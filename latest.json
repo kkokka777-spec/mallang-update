@@ -1,1 +1,1 @@
-{"version":"1.7.1","file":"app-1.7.1.mallang","sha256":"11aa8fd65bfcdc9be5f0e67ec9631b30c5ea44089b37be9e215f464f649ba12e","notes":"일부 공개 재생목록을 못 읽던 문제를 고쳤어요."}
+{"version":"1.7.2","file":"app-1.7.2.mallang","sha256":"7aa92e125827d64557bb62e5f866d44c5d11e755937c303cea77a6adcda8182e","notes":"음악을 듣는 중에 곡을 추가해도 듣던 곡이 끊기지 않아요."}
